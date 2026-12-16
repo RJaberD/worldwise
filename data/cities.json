@@ -1,0 +1,40 @@
+{
+  "cities": [
+    {
+      "cityName": "Tehran",
+      "country": "Iran",
+      "emoji": "🇮🇷",
+      "date": "2026-11-22T15:00:39.930Z",
+      "notes": "",
+      "position": {
+        "lat": 35.703615092365,
+        "lng": 51.29791259765626
+      },
+      "id": 1
+    },
+    {
+      "cityName": "Tehran",
+      "country": "Iran",
+      "emoji": "🇮🇷",
+      "date": "2026-11-22T15:00:43.625Z",
+      "notes": "",
+      "position": {
+        "lat": 35.67971358189661,
+        "lng": 51.39610290527344
+      },
+      "id": 2
+    },
+    {
+      "cityName": "دهستان غنی آباد",
+      "country": "Iran",
+      "emoji": "🇮🇷",
+      "date": "2026-11-22T15:00:46.241Z",
+      "notes": "",
+      "position": {
+        "lat": 35.60495868340404,
+        "lng": 51.50390625000001
+      },
+      "id": 3
+    }
+  ]
+}

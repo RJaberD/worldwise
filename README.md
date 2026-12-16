@@ -4,19 +4,15 @@
 
 ## Live Demo
 
-[View Live Project](https://empty-paper-75ed.rq190r.workers.dev/)
+[View Live Project](https://worldwise.rq190r.workers.dev/)
 
 ## Tech Stack
 
-React · React Query · Supabase · Styled Components · Vite · React Router
+React · Context API · Leaflet · CSS Modules · Vite · React Router
 
 ## Features
 
-- لاگین و اهراز هویت
-- مدیریت و ویرایش پروفایل کاربری
-- افزودن یوزر جدید
-- مدیریت اتاق ها و رزور ها (ساخت ، ویراش و حذف اتاق ها)
-- مشاهده اطلاعات اقامت مهمانان
-- فیلتر اتاق ها و دیتا رزرو ها
-- نمایش آمار رزرو با نمودار
-- دارک مود
+- مدیریت شهر ها و کشور های بازدید شده(ویرایش و حذف)
+- ثبت اطلاعات سفر
+- نمایش موقعیت شهر ها بر روی نقشه
+- دریافت خودکار لوکیشن
